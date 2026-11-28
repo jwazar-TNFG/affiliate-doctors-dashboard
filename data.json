@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:20:01",
+  "updated": "2026-11-28T16:20:03",
   "month": "November 2026",
   "data": [
     {
@@ -15,19 +15,19 @@
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 301,
-      "net": 301,
+      "gross": 302,
+      "net": 302,
       "owed": 0,
-      "percent": 150
+      "percent": 151
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 270,
-      "net": 270,
+      "gross": 275,
+      "net": 275,
       "owed": 0,
-      "percent": 270
+      "percent": 275
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
