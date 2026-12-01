@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:20:00",
+  "updated": "2026-12-01T14:20:00",
   "month": "December 2026",
   "data": [
     {
@@ -87,8 +87,8 @@
       "clinic_name": "Physicians Group / Path Medical",
       "state": "Florida",
       "monthly_goal": 0,
-      "gross": 0,
-      "net": 0,
+      "gross": 1,
+      "net": 1,
       "owed": 0,
       "percent": 0
     }
