@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:20:02",
+  "updated": "2026-12-02T10:20:03",
   "month": "December 2026",
   "data": [
     {
@@ -51,10 +51,10 @@
       "clinic_name": "Victor Patel",
       "state": "Florida",
       "monthly_goal": 25,
-      "gross": 3,
-      "net": 3,
-      "owed": 22,
-      "percent": 12
+      "gross": 4,
+      "net": 4,
+      "owed": 21,
+      "percent": 16
     },
     {
       "clinic_name": "Dr. Genao",
