@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-02T22:20:00",
+  "updated": "2026-12-03T08:20:00",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 18,
-      "net": 18,
-      "owed": 182,
-      "percent": 9
+      "gross": 20,
+      "net": 20,
+      "owed": 180,
+      "percent": 10
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 20,
-      "net": 20,
-      "owed": 80,
-      "percent": 20
+      "gross": 21,
+      "net": 21,
+      "owed": 79,
+      "percent": 21
     },
     {
       "clinic_name": "Arrowhead Clinics",
@@ -42,10 +42,10 @@
       "clinic_name": "Hess Orthopedics (NJ)",
       "state": "New Jersey",
       "monthly_goal": 25,
-      "gross": 1,
-      "net": 1,
-      "owed": 24,
-      "percent": 4
+      "gross": 2,
+      "net": 2,
+      "owed": 23,
+      "percent": 8
     },
     {
       "clinic_name": "Victor Patel",
