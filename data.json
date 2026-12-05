@@ -1,33 +1,24 @@
 {
-  "updated": "2026-12-04T20:20:01",
+  "updated": "2026-12-04T22:20:02",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 47,
-      "net": 47,
-      "owed": 153,
+      "gross": 48,
+      "net": 48,
+      "owed": 152,
       "percent": 24
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 34,
-      "net": 34,
-      "owed": 66,
-      "percent": 34
-    },
-    {
-      "clinic_name": "Arrowhead Clinics",
-      "state": "Georgia",
-      "monthly_goal": 51,
-      "gross": 5,
-      "net": 5,
-      "owed": 46,
-      "percent": 10
+      "gross": 35,
+      "net": 35,
+      "owed": 65,
+      "percent": 35
     },
     {
       "clinic_name": "Dr. Khan (FL)",
@@ -37,6 +28,15 @@
       "net": 4,
       "owed": 46,
       "percent": 8
+    },
+    {
+      "clinic_name": "Arrowhead Clinics",
+      "state": "Georgia",
+      "monthly_goal": 51,
+      "gross": 7,
+      "net": 7,
+      "owed": 44,
+      "percent": 14
     },
     {
       "clinic_name": "Victor Patel",
