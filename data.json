@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-04T18:20:00",
+  "updated": "2026-12-04T20:20:01",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 42,
-      "net": 42,
-      "owed": 158,
-      "percent": 21
+      "gross": 47,
+      "net": 47,
+      "owed": 153,
+      "percent": 24
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 33,
-      "net": 33,
-      "owed": 67,
-      "percent": 33
+      "gross": 34,
+      "net": 34,
+      "owed": 66,
+      "percent": 34
     },
     {
       "clinic_name": "Arrowhead Clinics",
