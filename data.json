@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:20:00",
+  "updated": "2026-12-05T14:20:00",
   "month": "December 2026",
   "data": [
     {
@@ -24,10 +24,10 @@
       "clinic_name": "Dr. Khan (FL)",
       "state": "Florida",
       "monthly_goal": 50,
-      "gross": 4,
-      "net": 4,
-      "owed": 46,
-      "percent": 8
+      "gross": 5,
+      "net": 5,
+      "owed": 45,
+      "percent": 10
     },
     {
       "clinic_name": "Arrowhead Clinics",
