@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:20:04",
+  "updated": "2026-12-05T22:20:03",
   "month": "December 2026",
   "data": [
     {
@@ -78,17 +78,17 @@
       "clinic_name": "Neal",
       "state": "Florida",
       "monthly_goal": 2,
-      "gross": 0,
-      "net": 0,
-      "owed": 2,
-      "percent": 0
+      "gross": 1,
+      "net": 1,
+      "owed": 1,
+      "percent": 50
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
       "state": "Florida",
       "monthly_goal": 0,
-      "gross": 16,
-      "net": 16,
+      "gross": 18,
+      "net": 18,
       "owed": 0,
       "percent": 0
     }
