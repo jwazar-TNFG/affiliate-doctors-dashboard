@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:20:00",
+  "updated": "2026-12-06T18:20:00",
   "month": "December 2026",
   "data": [
     {
@@ -15,10 +15,10 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 42,
-      "net": 42,
-      "owed": 58,
-      "percent": 42
+      "gross": 43,
+      "net": 43,
+      "owed": 57,
+      "percent": 43
     },
     {
       "clinic_name": "Dr. Khan (FL)",
