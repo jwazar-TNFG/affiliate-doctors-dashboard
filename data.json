@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-07T10:20:02",
+  "updated": "2026-12-07T12:20:01",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 58,
-      "net": 58,
-      "owed": 142,
-      "percent": 29
+      "gross": 62,
+      "net": 62,
+      "owed": 138,
+      "percent": 31
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 50,
-      "net": 50,
-      "owed": 50,
-      "percent": 50
+      "gross": 54,
+      "net": 54,
+      "owed": 46,
+      "percent": 54
     },
     {
       "clinic_name": "Dr. Khan (FL)",
@@ -33,10 +33,10 @@
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 9,
-      "net": 9,
-      "owed": 42,
-      "percent": 18
+      "gross": 10,
+      "net": 10,
+      "owed": 41,
+      "percent": 20
     },
     {
       "clinic_name": "Victor Patel",
@@ -75,22 +75,22 @@
       "percent": 0
     },
     {
-      "clinic_name": "Neal",
-      "state": "Florida",
-      "monthly_goal": 2,
-      "gross": 1,
-      "net": 1,
-      "owed": 1,
-      "percent": 50
-    },
-    {
       "clinic_name": "Physicians Group / Path Medical",
       "state": "Florida",
       "monthly_goal": 0,
-      "gross": 19,
-      "net": 19,
+      "gross": 20,
+      "net": 20,
       "owed": 0,
       "percent": 0
+    },
+    {
+      "clinic_name": "Neal",
+      "state": "Florida",
+      "monthly_goal": 2,
+      "gross": 2,
+      "net": 2,
+      "owed": 0,
+      "percent": 100
     }
   ]
 }
