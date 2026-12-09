@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08T20:20:00",
+  "updated": "2026-12-08T22:20:00",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 84,
-      "net": 84,
-      "owed": 116,
+      "gross": 85,
+      "net": 85,
+      "owed": 115,
       "percent": 42
     },
     {
@@ -24,10 +24,10 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 67,
-      "net": 67,
-      "owed": 33,
-      "percent": 67
+      "gross": 69,
+      "net": 69,
+      "owed": 31,
+      "percent": 69
     },
     {
       "clinic_name": "Arrowhead Clinics",
@@ -60,10 +60,10 @@
       "clinic_name": "Hess Orthopedics (NJ)",
       "state": "New Jersey",
       "monthly_goal": 25,
-      "gross": 19,
-      "net": 19,
-      "owed": 6,
-      "percent": 76
+      "gross": 20,
+      "net": 20,
+      "owed": 5,
+      "percent": 80
     },
     {
       "clinic_name": "Dr. Nalley",
