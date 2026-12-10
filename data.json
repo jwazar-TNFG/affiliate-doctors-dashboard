@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-09T18:20:04",
+  "updated": "2026-12-09T20:20:00",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 100,
-      "net": 100,
-      "owed": 100,
+      "gross": 101,
+      "net": 101,
+      "owed": 99,
       "percent": 50
     },
     {
@@ -33,19 +33,19 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 79,
-      "net": 79,
-      "owed": 21,
-      "percent": 79
+      "gross": 80,
+      "net": 80,
+      "owed": 20,
+      "percent": 80
     },
     {
       "clinic_name": "Victor Patel",
       "state": "Florida",
       "monthly_goal": 25,
-      "gross": 8,
-      "net": 8,
-      "owed": 17,
-      "percent": 32
+      "gross": 9,
+      "net": 9,
+      "owed": 16,
+      "percent": 36
     },
     {
       "clinic_name": "Dr. Genao",
