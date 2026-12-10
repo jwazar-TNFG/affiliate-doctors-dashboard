@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:20:00",
+  "updated": "2026-12-09T22:20:00",
   "month": "December 2026",
   "data": [
     {
@@ -24,19 +24,19 @@
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 22,
-      "net": 22,
-      "owed": 29,
-      "percent": 43
+      "gross": 23,
+      "net": 23,
+      "owed": 28,
+      "percent": 45
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 80,
-      "net": 80,
-      "owed": 20,
-      "percent": 80
+      "gross": 81,
+      "net": 81,
+      "owed": 19,
+      "percent": 81
     },
     {
       "clinic_name": "Victor Patel",
