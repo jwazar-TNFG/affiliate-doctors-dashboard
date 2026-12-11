@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10T22:20:03",
+  "updated": "2026-12-11T08:20:03",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 118,
-      "net": 118,
-      "owed": 82,
-      "percent": 59
+      "gross": 119,
+      "net": 119,
+      "owed": 81,
+      "percent": 60
     },
     {
       "clinic_name": "Dr. Khan (FL)",
@@ -42,10 +42,10 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 88,
-      "net": 88,
-      "owed": 12,
-      "percent": 88
+      "gross": 89,
+      "net": 89,
+      "owed": 11,
+      "percent": 89
     },
     {
       "clinic_name": "Dr. Genao",
