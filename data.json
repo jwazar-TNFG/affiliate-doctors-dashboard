@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:20:00",
+  "updated": "2026-12-11T18:20:02",
   "month": "December 2026",
   "data": [
     {
@@ -15,19 +15,19 @@
       "clinic_name": "Dr. Khan (FL)",
       "state": "Florida",
       "monthly_goal": 50,
-      "gross": 11,
-      "net": 11,
-      "owed": 39,
-      "percent": 22
+      "gross": 12,
+      "net": 12,
+      "owed": 38,
+      "percent": 24
     },
     {
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 26,
-      "net": 26,
-      "owed": 25,
-      "percent": 51
+      "gross": 28,
+      "net": 28,
+      "owed": 23,
+      "percent": 55
     },
     {
       "clinic_name": "Victor Patel",
@@ -66,15 +66,6 @@
       "percent": 0
     },
     {
-      "clinic_name": "Hess Orthopedics (NJ)",
-      "state": "New Jersey",
-      "monthly_goal": 25,
-      "gross": 22,
-      "net": 22,
-      "owed": 3,
-      "percent": 88
-    },
-    {
       "clinic_name": "Physicians Group / Path Medical",
       "state": "Florida",
       "monthly_goal": 0,
@@ -82,6 +73,15 @@
       "net": 33,
       "owed": 0,
       "percent": 0
+    },
+    {
+      "clinic_name": "Hess Orthopedics (NJ)",
+      "state": "New Jersey",
+      "monthly_goal": 25,
+      "gross": 27,
+      "net": 27,
+      "owed": 0,
+      "percent": 108
     },
     {
       "clinic_name": "Neal",
