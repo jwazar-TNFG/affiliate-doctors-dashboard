@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:20:00",
+  "updated": "2026-12-10T22:20:03",
   "month": "December 2026",
   "data": [
     {
@@ -24,28 +24,28 @@
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 24,
-      "net": 24,
-      "owed": 27,
-      "percent": 47
+      "gross": 26,
+      "net": 26,
+      "owed": 25,
+      "percent": 51
     },
     {
       "clinic_name": "Victor Patel",
       "state": "Florida",
       "monthly_goal": 25,
-      "gross": 10,
-      "net": 10,
-      "owed": 15,
-      "percent": 40
+      "gross": 11,
+      "net": 11,
+      "owed": 14,
+      "percent": 44
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 87,
-      "net": 87,
-      "owed": 13,
-      "percent": 87
+      "gross": 88,
+      "net": 88,
+      "owed": 12,
+      "percent": 88
     },
     {
       "clinic_name": "Dr. Genao",
