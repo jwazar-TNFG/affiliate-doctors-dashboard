@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-11T22:20:03",
+  "updated": "2026-12-12T08:20:01",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 126,
-      "net": 126,
-      "owed": 74,
-      "percent": 63
+      "gross": 130,
+      "net": 130,
+      "owed": 70,
+      "percent": 65
     },
     {
       "clinic_name": "Dr. Khan (FL)",
@@ -39,15 +39,6 @@
       "percent": 48
     },
     {
-      "clinic_name": "Illinois Orthopedic Network (ION)",
-      "state": "Illinois",
-      "monthly_goal": 100,
-      "gross": 94,
-      "net": 94,
-      "owed": 6,
-      "percent": 94
-    },
-    {
       "clinic_name": "Dr. Genao",
       "state": "Florida",
       "monthly_goal": 15,
@@ -64,6 +55,15 @@
       "net": 0,
       "owed": 5,
       "percent": 0
+    },
+    {
+      "clinic_name": "Illinois Orthopedic Network (ION)",
+      "state": "Illinois",
+      "monthly_goal": 100,
+      "gross": 101,
+      "net": 101,
+      "owed": 0,
+      "percent": 101
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
