@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-12T18:20:00",
+  "updated": "2026-12-12T20:20:01",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 135,
-      "net": 135,
-      "owed": 65,
+      "gross": 136,
+      "net": 136,
+      "owed": 64,
       "percent": 68
     },
     {
