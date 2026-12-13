@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-13T10:20:00",
+  "updated": "2026-12-13T12:20:00",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 136,
-      "net": 136,
-      "owed": 64,
+      "gross": 137,
+      "net": 137,
+      "owed": 63,
       "percent": 68
     },
     {
@@ -24,10 +24,10 @@
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 28,
-      "net": 28,
-      "owed": 23,
-      "percent": 55
+      "gross": 29,
+      "net": 29,
+      "owed": 22,
+      "percent": 57
     },
     {
       "clinic_name": "Victor Patel",
@@ -69,8 +69,8 @@
       "clinic_name": "Physicians Group / Path Medical",
       "state": "Florida",
       "monthly_goal": 0,
-      "gross": 38,
-      "net": 38,
+      "gross": 40,
+      "net": 40,
       "owed": 0,
       "percent": 0
     },
