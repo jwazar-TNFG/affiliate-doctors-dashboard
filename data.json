@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15T22:20:02",
+  "updated": "2026-12-16T08:20:00",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Dr. Khan (FL)",
       "state": "Florida",
       "monthly_goal": 50,
-      "gross": 13,
-      "net": 13,
-      "owed": 37,
-      "percent": 26
+      "gross": 14,
+      "net": 14,
+      "owed": 36,
+      "percent": 28
     },
     {
       "clinic_name": "Georgia Injury Centers",
@@ -24,10 +24,10 @@
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 38,
-      "net": 38,
-      "owed": 13,
-      "percent": 75
+      "gross": 39,
+      "net": 39,
+      "owed": 12,
+      "percent": 76
     },
     {
       "clinic_name": "Victor Patel",
