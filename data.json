@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-16T12:20:02",
+  "updated": "2026-12-16T14:20:02",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Dr. Khan (FL)",
       "state": "Florida",
       "monthly_goal": 50,
-      "gross": 15,
-      "net": 15,
-      "owed": 35,
-      "percent": 30
+      "gross": 17,
+      "net": 17,
+      "owed": 33,
+      "percent": 34
     },
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 175,
-      "net": 175,
-      "owed": 25,
+      "gross": 176,
+      "net": 176,
+      "owed": 24,
       "percent": 88
     },
     {
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 39,
-      "net": 39,
-      "owed": 12,
-      "percent": 76
+      "gross": 40,
+      "net": 40,
+      "owed": 11,
+      "percent": 78
     },
     {
       "clinic_name": "Victor Patel",
@@ -78,19 +78,19 @@
       "clinic_name": "Hess Orthopedics (NJ)",
       "state": "New Jersey",
       "monthly_goal": 25,
-      "gross": 47,
-      "net": 47,
+      "gross": 50,
+      "net": 50,
       "owed": 0,
-      "percent": 188
+      "percent": 200
     },
     {
       "clinic_name": "Neal",
       "state": "Florida",
       "monthly_goal": 2,
-      "gross": 3,
-      "net": 3,
+      "gross": 4,
+      "net": 4,
       "owed": 0,
-      "percent": 150
+      "percent": 200
     }
   ]
 }
