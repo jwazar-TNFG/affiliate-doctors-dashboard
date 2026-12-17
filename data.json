@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:20:00",
+  "updated": "2026-12-17T16:20:00",
   "month": "December 2026",
   "data": [
     {
@@ -21,15 +21,6 @@
       "percent": 60
     },
     {
-      "clinic_name": "Georgia Injury Centers",
-      "state": "Georgia",
-      "monthly_goal": 200,
-      "gross": 191,
-      "net": 191,
-      "owed": 9,
-      "percent": 96
-    },
-    {
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
@@ -37,6 +28,15 @@
       "net": 43,
       "owed": 8,
       "percent": 84
+    },
+    {
+      "clinic_name": "Georgia Injury Centers",
+      "state": "Georgia",
+      "monthly_goal": 200,
+      "gross": 193,
+      "net": 193,
+      "owed": 7,
+      "percent": 96
     },
     {
       "clinic_name": "Dr. Nalley",
@@ -51,10 +51,10 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 163,
-      "net": 163,
+      "gross": 165,
+      "net": 165,
       "owed": 0,
-      "percent": 163
+      "percent": 165
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
