@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:20:03",
+  "updated": "2026-12-18T16:20:03",
   "month": "December 2026",
   "data": [
     {
@@ -42,9 +42,9 @@
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 199,
-      "net": 199,
-      "owed": 1,
+      "gross": 201,
+      "net": 201,
+      "owed": 0,
       "percent": 100
     },
     {
@@ -60,8 +60,8 @@
       "clinic_name": "Physicians Group / Path Medical",
       "state": "Florida",
       "monthly_goal": 0,
-      "gross": 59,
-      "net": 59,
+      "gross": 60,
+      "net": 60,
       "owed": 0,
       "percent": 0
     },
