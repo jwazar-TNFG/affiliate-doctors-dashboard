@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:20:03",
+  "updated": "2026-12-17T20:20:02",
   "month": "December 2026",
   "data": [
     {
@@ -33,10 +33,10 @@
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 194,
-      "net": 194,
-      "owed": 6,
-      "percent": 97
+      "gross": 195,
+      "net": 195,
+      "owed": 5,
+      "percent": 98
     },
     {
       "clinic_name": "Dr. Nalley",
@@ -60,8 +60,8 @@
       "clinic_name": "Physicians Group / Path Medical",
       "state": "Florida",
       "monthly_goal": 0,
-      "gross": 57,
-      "net": 57,
+      "gross": 59,
+      "net": 59,
       "owed": 0,
       "percent": 0
     },
