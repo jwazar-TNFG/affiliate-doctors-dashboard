@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18T22:20:00",
+  "updated": "2026-12-19T08:20:02",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Dr. Khan (FL)",
       "state": "Florida",
       "monthly_goal": 50,
-      "gross": 22,
-      "net": 22,
-      "owed": 28,
-      "percent": 44
+      "gross": 24,
+      "net": 24,
+      "owed": 26,
+      "percent": 48
     },
     {
       "clinic_name": "Victor Patel",
@@ -33,17 +33,17 @@
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 49,
-      "net": 49,
-      "owed": 2,
-      "percent": 96
+      "gross": 50,
+      "net": 50,
+      "owed": 1,
+      "percent": 98
     },
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 206,
-      "net": 206,
+      "gross": 207,
+      "net": 207,
       "owed": 0,
       "percent": 103
     },
@@ -51,17 +51,17 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 180,
-      "net": 180,
+      "gross": 183,
+      "net": 183,
       "owed": 0,
-      "percent": 180
+      "percent": 183
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
       "state": "Florida",
       "monthly_goal": 0,
-      "gross": 61,
-      "net": 61,
+      "gross": 62,
+      "net": 62,
       "owed": 0,
       "percent": 0
     },
