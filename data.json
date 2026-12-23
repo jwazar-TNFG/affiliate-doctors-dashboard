@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:20:03",
+  "updated": "2026-12-22T22:20:02",
   "month": "December 2026",
   "data": [
     {
@@ -24,17 +24,17 @@
       "clinic_name": "Victor Patel",
       "state": "Florida",
       "monthly_goal": 25,
-      "gross": 20,
-      "net": 20,
-      "owed": 5,
-      "percent": 80
+      "gross": 22,
+      "net": 22,
+      "owed": 3,
+      "percent": 88
     },
     {
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 249,
-      "net": 249,
+      "gross": 251,
+      "net": 251,
       "owed": 0,
       "percent": 125
     },
@@ -42,10 +42,10 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 226,
-      "net": 226,
+      "gross": 229,
+      "net": 229,
       "owed": 0,
-      "percent": 226
+      "percent": 229
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
