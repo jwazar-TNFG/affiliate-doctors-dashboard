@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:20:03",
+  "updated": "2026-12-23T22:20:01",
   "month": "December 2026",
   "data": [
     {
@@ -60,10 +60,10 @@
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 64,
-      "net": 64,
+      "gross": 65,
+      "net": 65,
       "owed": 0,
-      "percent": 125
+      "percent": 127
     },
     {
       "clinic_name": "Hess Orthopedics (NJ)",
