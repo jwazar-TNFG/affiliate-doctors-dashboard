@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:20:00",
+  "updated": "2026-12-26T14:20:01",
   "month": "December 2026",
   "data": [
     {
@@ -69,10 +69,10 @@
       "clinic_name": "Hess Orthopedics (NJ)",
       "state": "New Jersey",
       "monthly_goal": 25,
-      "gross": 81,
-      "net": 81,
+      "gross": 82,
+      "net": 82,
       "owed": 0,
-      "percent": 324
+      "percent": 328
     },
     {
       "clinic_name": "Dr. Genao",
