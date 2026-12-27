@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:20:02",
+  "updated": "2026-12-26T20:20:00",
   "month": "December 2026",
   "data": [
     {
@@ -33,19 +33,19 @@
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 276,
-      "net": 276,
+      "gross": 278,
+      "net": 278,
       "owed": 0,
-      "percent": 138
+      "percent": 139
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 258,
-      "net": 258,
+      "gross": 260,
+      "net": 260,
       "owed": 0,
-      "percent": 258
+      "percent": 260
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
@@ -60,10 +60,10 @@
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 71,
-      "net": 71,
+      "gross": 72,
+      "net": 72,
       "owed": 0,
-      "percent": 139
+      "percent": 141
     },
     {
       "clinic_name": "Hess Orthopedics (NJ)",
