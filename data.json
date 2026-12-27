@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-26T22:20:03",
+  "updated": "2026-12-27T08:20:02",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Dr. Khan (FL)",
       "state": "Florida",
       "monthly_goal": 50,
-      "gross": 31,
-      "net": 31,
-      "owed": 19,
-      "percent": 62
+      "gross": 32,
+      "net": 32,
+      "owed": 18,
+      "percent": 64
     },
     {
       "clinic_name": "Dr. Nalley",
@@ -33,19 +33,19 @@
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 280,
-      "net": 280,
+      "gross": 282,
+      "net": 282,
       "owed": 0,
-      "percent": 140
+      "percent": 141
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 263,
-      "net": 263,
+      "gross": 267,
+      "net": 267,
       "owed": 0,
-      "percent": 263
+      "percent": 267
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
@@ -60,28 +60,28 @@
       "clinic_name": "Arrowhead Clinics",
       "state": "Georgia",
       "monthly_goal": 51,
-      "gross": 73,
-      "net": 73,
+      "gross": 74,
+      "net": 74,
       "owed": 0,
-      "percent": 143
+      "percent": 145
     },
     {
       "clinic_name": "Hess Orthopedics (NJ)",
       "state": "New Jersey",
       "monthly_goal": 25,
-      "gross": 83,
-      "net": 83,
+      "gross": 86,
+      "net": 86,
       "owed": 0,
-      "percent": 332
+      "percent": 344
     },
     {
       "clinic_name": "Dr. Genao",
       "state": "Florida",
       "monthly_goal": 15,
-      "gross": 21,
-      "net": 21,
+      "gross": 23,
+      "net": 23,
       "owed": 0,
-      "percent": 140
+      "percent": 153
     },
     {
       "clinic_name": "Neal",
