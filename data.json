@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:20:01",
+  "updated": "2026-12-29T14:20:00",
   "month": "December 2026",
   "data": [
     {
@@ -33,10 +33,10 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 289,
-      "net": 289,
+      "gross": 290,
+      "net": 290,
       "owed": 0,
-      "percent": 289
+      "percent": 290
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
