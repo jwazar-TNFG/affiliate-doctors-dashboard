@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29T22:20:04",
+  "updated": "2026-12-30T08:20:00",
   "month": "December 2026",
   "data": [
     {
       "clinic_name": "Dr. Khan (FL)",
       "state": "Florida",
       "monthly_goal": 50,
-      "gross": 39,
-      "net": 39,
-      "owed": 11,
-      "percent": 78
+      "gross": 40,
+      "net": 40,
+      "owed": 10,
+      "percent": 80
     },
     {
       "clinic_name": "Dr. Nalley",
@@ -33,17 +33,17 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 300,
-      "net": 300,
+      "gross": 303,
+      "net": 303,
       "owed": 0,
-      "percent": 300
+      "percent": 303
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
       "state": "Florida",
       "monthly_goal": 0,
-      "gross": 82,
-      "net": 82,
+      "gross": 83,
+      "net": 83,
       "owed": 0,
       "percent": 0
     },
