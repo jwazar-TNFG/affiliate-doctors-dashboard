@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:20:01",
+  "updated": "2026-12-30T16:20:00",
   "month": "December 2026",
   "data": [
     {
@@ -24,8 +24,8 @@
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 319,
-      "net": 319,
+      "gross": 321,
+      "net": 321,
       "owed": 0,
       "percent": 160
     },
@@ -87,10 +87,10 @@
       "clinic_name": "Victor Patel",
       "state": "Florida",
       "monthly_goal": 25,
-      "gross": 32,
-      "net": 32,
+      "gross": 33,
+      "net": 33,
       "owed": 0,
-      "percent": 128
+      "percent": 132
     }
   ]
 }
