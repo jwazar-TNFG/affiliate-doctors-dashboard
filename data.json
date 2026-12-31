@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:20:02",
+  "updated": "2026-12-31T08:20:01",
   "month": "December 2026",
   "data": [
     {
@@ -33,10 +33,10 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 309,
-      "net": 309,
+      "gross": 311,
+      "net": 311,
       "owed": 0,
-      "percent": 309
+      "percent": 311
     },
     {
       "clinic_name": "Physicians Group / Path Medical",
@@ -87,10 +87,10 @@
       "clinic_name": "Victor Patel",
       "state": "Florida",
       "monthly_goal": 25,
-      "gross": 33,
-      "net": 33,
+      "gross": 34,
+      "net": 34,
       "owed": 0,
-      "percent": 132
+      "percent": 136
     }
   ]
 }
