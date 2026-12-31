@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:20:00",
+  "updated": "2026-12-31T18:20:00",
   "month": "December 2026",
   "data": [
     {
@@ -24,10 +24,10 @@
       "clinic_name": "Georgia Injury Centers",
       "state": "Georgia",
       "monthly_goal": 200,
-      "gross": 326,
-      "net": 326,
+      "gross": 329,
+      "net": 329,
       "owed": 0,
-      "percent": 163
+      "percent": 164
     },
     {
       "clinic_name": "Illinois Orthopedic Network (ION)",
