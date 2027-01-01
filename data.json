@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:20:02",
+  "updated": "2027-01-01T16:20:00",
   "month": "January 2027",
   "data": [
     {
@@ -15,10 +15,10 @@
       "clinic_name": "Illinois Orthopedic Network (ION)",
       "state": "Illinois",
       "monthly_goal": 100,
-      "gross": 0,
-      "net": 0,
-      "owed": 100,
-      "percent": 0
+      "gross": 2,
+      "net": 2,
+      "owed": 98,
+      "percent": 2
     },
     {
       "clinic_name": "Arrowhead Clinics",
@@ -39,15 +39,6 @@
       "percent": 0
     },
     {
-      "clinic_name": "Hess Orthopedics (NJ)",
-      "state": "New Jersey",
-      "monthly_goal": 25,
-      "gross": 0,
-      "net": 0,
-      "owed": 25,
-      "percent": 0
-    },
-    {
       "clinic_name": "Victor Patel",
       "state": "Florida",
       "monthly_goal": 25,
@@ -55,6 +46,15 @@
       "net": 0,
       "owed": 25,
       "percent": 0
+    },
+    {
+      "clinic_name": "Hess Orthopedics (NJ)",
+      "state": "New Jersey",
+      "monthly_goal": 25,
+      "gross": 1,
+      "net": 1,
+      "owed": 24,
+      "percent": 4
     },
     {
       "clinic_name": "Dr. Genao",
