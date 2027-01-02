@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:20:00",
+  "updated": "2027-01-01T20:20:01",
   "month": "January 2027",
   "data": [
     {
@@ -21,15 +21,6 @@
       "percent": 4
     },
     {
-      "clinic_name": "Arrowhead Clinics",
-      "state": "Georgia",
-      "monthly_goal": 51,
-      "gross": 0,
-      "net": 0,
-      "owed": 51,
-      "percent": 0
-    },
-    {
       "clinic_name": "Dr. Khan (FL)",
       "state": "Florida",
       "monthly_goal": 50,
@@ -37,6 +28,15 @@
       "net": 0,
       "owed": 50,
       "percent": 0
+    },
+    {
+      "clinic_name": "Arrowhead Clinics",
+      "state": "Georgia",
+      "monthly_goal": 51,
+      "gross": 3,
+      "net": 3,
+      "owed": 48,
+      "percent": 6
     },
     {
       "clinic_name": "Victor Patel",
